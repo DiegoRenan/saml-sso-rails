@@ -1,0 +1,3 @@
+<h1>Área autenticada</h1>
+<p>Olá, <%= current_user.name || current_user.email %> (<%= current_user.provider || "senha local" %>)</p>
+<%= button_to "Sair", destroy_user_session_path, method: :delete %>

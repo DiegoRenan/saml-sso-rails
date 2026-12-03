@@ -1,0 +1,9 @@
+# IdP SAML de teste (SimpleSAMLphp). Usuários: user1/user1pass, user2/user2pass
+services:
+  idp:
+    image: kristophjunge/test-saml-idp
+    ports: ["8080:8080"]
+    environment:
+      SIMPLESAMLPHP_SP_ENTITY_ID: http://localhost:3000/users/auth/saml/metadata
+      SIMPLESAMLPHP_SP_ASSERTION_CONSUMER_SERVICE: http://localhost:3000/users/auth/saml/callback
+      SIMPLESAMLPHP_SP_SINGLE_LOGOUT_SERVICE: http://localhost:3000/users/auth/saml/slo
