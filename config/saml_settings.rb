@@ -26,7 +26,7 @@ module SamlSettings
       name_identifier_format: "urn:oasis:names:tc:SAML:1.1:nameid-format:emailAddress",
       # NameID transitório muda a cada login; o vínculo da conta usa um atributo estável.
       uid_attribute: "uid",
-      attribute_statements: { email: ["email"], name: ["displayName", "cn"] },
+      attribute_statements: { email: [ "email" ], name: [ "displayName", "cn" ] },
       security: { want_assertions_signed: true, check_idp_cert_expiration: true }
     }
   end

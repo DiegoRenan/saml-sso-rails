@@ -23,7 +23,7 @@ RSpec.describe "Validação da resposta SAML" do
 
   def validate(xml = raw, **opts)
     response = OneLogin::RubySaml::Response.new(Base64.strict_encode64(xml), settings: settings(**opts))
-    [response.is_valid?, response.errors.join("; "), response]
+    [ response.is_valid?, response.errors.join("; "), response ]
   end
 
   around { |ex| travel_to(issued_at + 10.seconds) { ex.run } }

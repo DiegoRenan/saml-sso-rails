@@ -43,5 +43,5 @@ gem "devise", "~> 5.0"
 gem "omniauth-saml", "~> 2.2"
 gem "omniauth-rails_csrf_protection", "~> 2.0"
 
-gem "rspec-rails", "~> 8.1", groups: [:development, :test]
-gem "capybara", "~> 3.40", groups: [:development, :test]
+gem "rspec-rails", "~> 8.1", groups: [ :development, :test ]
+gem "capybara", "~> 3.40", groups: [ :development, :test ]

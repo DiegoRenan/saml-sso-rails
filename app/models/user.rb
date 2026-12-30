@@ -1,7 +1,7 @@
 class User < ApplicationRecord
   devise :database_authenticatable, :registerable, :recoverable,
          :rememberable, :validatable,
-         :omniauthable, omniauth_providers: [:saml]
+         :omniauthable, omniauth_providers: [ :saml ]
 
   # Usuários que entram por SSO não têm senha local.
   def password_required?
